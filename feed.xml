@@ -652,5 +652,15 @@ AI Generated</description>
     <pubDate>Sat, 28 Nov 2026 13:30:05 +0000</pubDate>
     <itunes:duration>885</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — November 29, 2026</title>
+    <description>Character.AI's private chat logs head to a bankruptcy auction, Parliament demands Anthropic's unredacted safety report, a Stanford physicist and GPT-6 Astra take on quantum gravity, and bitcoin closes its worst month in four years. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-f97bff49-6e6b-48a6-a6d6-07c47f585260.mp3" length="6944766" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-f97bff49-6e6b-48a6-a6d6-07c47f585260</guid>
+    <pubDate>Sun, 29 Nov 2026 13:31:46 +0000</pubDate>
+    <itunes:duration>865</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
