@@ -672,5 +672,15 @@ AI Generated</description>
     <pubDate>Mon, 30 Nov 2026 13:36:05 +0000</pubDate>
     <itunes:duration>1014</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 1, 2026</title>
+    <description>Anthropic hits the brakes on its next frontier model while its quantum lattice paper sparks an encryption scare, Nvidia faces Congress on the same day it launches the Nemotron 4 family, and bitcoin closes its worst November since 2018. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-bc5a52e3-53c1-47a0-b409-9c52891b4b10.mp3" length="6878526" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-bc5a52e3-53c1-47a0-b409-9c52891b4b10</guid>
+    <pubDate>Tue, 01 Dec 2026 13:34:47 +0000</pubDate>
+    <itunes:duration>857</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
