@@ -682,5 +682,15 @@ AI Generated</description>
     <pubDate>Tue, 01 Dec 2026 13:34:47 +0000</pubDate>
     <itunes:duration>857</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 2, 2026</title>
+    <description>Amazon's first open-weight frontier model, OpenAI's stalling funding round, a model acing the UK's toughest cyber test, Nvidia and SpaceX putting AI in orbit, and bitcoin's tired bounce. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-e086cea9-4aaf-4999-bcfa-71b2d59b268e.mp3" length="7543230" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-e086cea9-4aaf-4999-bcfa-71b2d59b268e</guid>
+    <pubDate>Wed, 02 Dec 2026 22:43:56 +0000</pubDate>
+    <itunes:duration>940</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
