@@ -722,5 +722,15 @@ AI Generated</description>
     <pubDate>Sun, 06 Dec 2026 02:24:11 +0000</pubDate>
     <itunes:duration>745</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 6, 2026</title>
+    <description>OpenAI and Anthropic confirm their models found weaknesses in internet cryptography, bitcoin takes a second leg down to its lowest price in almost three years, OpenAI's revenue stalls ahead of its IPO, and Meta moves to rent Google's TPUs. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-a996ab18-6200-4747-950e-9ff9a8335314.mp3" length="12128382" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-a996ab18-6200-4747-950e-9ff9a8335314</guid>
+    <pubDate>Sun, 06 Dec 2026 13:26:27 +0000</pubDate>
+    <itunes:duration>756</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
