@@ -742,5 +742,15 @@ AI Generated</description>
     <pubDate>Mon, 07 Dec 2026 13:26:29 +0000</pubDate>
     <itunes:duration>758</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 8, 2026</title>
+    <description>OpenAI, Nvidia, Microsoft and Notion launch a portability standard for AI agents, bitcoin bounces toward forty-seven thousand as whales keep selling, Anthropic's mathematician claims forty-one new proofs, and GitHub's coding agent wins on cost per task. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-a2394870-53dd-4dcc-b347-018bebee5a56.mp3" length="11737854" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-a2394870-53dd-4dcc-b347-018bebee5a56</guid>
+    <pubDate>Tue, 08 Dec 2026 13:23:40 +0000</pubDate>
+    <itunes:duration>732</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
