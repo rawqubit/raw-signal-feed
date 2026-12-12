@@ -782,5 +782,15 @@ AI Generated</description>
     <pubDate>Fri, 11 Dec 2026 13:23:51 +0000</pubDate>
     <itunes:duration>889</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 12, 2026</title>
+    <description>OpenAI's GPT-6.3 Astra can grind on one request for a day, a worm turns coding-agent config files into a credential stealer, DeepSeek reportedly targets a 50B Shanghai IPO while House chip controls stall, and bitcoin steadies near 7,600 as miners get a difficulty cut. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-a60d36a7-1c9f-4379-9c43-143ed683a5f6.mp3" length="12987390" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-a60d36a7-1c9f-4379-9c43-143ed683a5f6</guid>
+    <pubDate>Sat, 12 Dec 2026 13:24:30 +0000</pubDate>
+    <itunes:duration>810</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
