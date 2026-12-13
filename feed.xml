@@ -792,5 +792,15 @@ AI Generated</description>
     <pubDate>Sat, 12 Dec 2026 13:24:30 +0000</pubDate>
     <itunes:duration>810</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 13, 2026</title>
+    <description>California prepares an AI kill switch it doesn't have yet, Ledger's nonce flaw leaks Taproot keys, 42 attorneys general fight Character.AI's chat-data sale, Huawei targets tenfold Ascend growth, and AlphaFold Kinome maps 150 million cellular switches. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-e00a1833-5956-42f2-8bad-49621b045fd5.mp3" length="13876734" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-e00a1833-5956-42f2-8bad-49621b045fd5</guid>
+    <pubDate>Sun, 13 Dec 2026 13:23:14 +0000</pubDate>
+    <itunes:duration>866</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
