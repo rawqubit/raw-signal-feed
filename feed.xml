@@ -802,5 +802,15 @@ AI Generated</description>
     <pubDate>Sun, 13 Dec 2026 13:23:14 +0000</pubDate>
     <itunes:duration>866</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 14, 2026</title>
+    <description>Azure's own host agent takes storage down across dozens of regions, an AI agent finds HDCP private keys in public monitor firmware, Nvidia's Nanolize rewrites repos at half the tokens, OpenAI claims three landmark math proofs, and Bitcoin's quantum upgrade forces the Satoshi freeze question. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-20fca434-0381-4774-9afb-84ecfcde7f62.mp3" length="15078270" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-20fca434-0381-4774-9afb-84ecfcde7f62</guid>
+    <pubDate>Mon, 14 Dec 2026 13:23:32 +0000</pubDate>
+    <itunes:duration>941</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
