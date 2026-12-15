@@ -812,5 +812,15 @@ AI Generated</description>
     <pubDate>Mon, 14 Dec 2026 13:23:32 +0000</pubDate>
     <itunes:duration>941</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 15, 2026</title>
+    <description>OpenAI's Skydive drives your Mac from a live video feed, Cloudflare signs an .6 billion CPU deal while Oracle's backlog meets negative cash flow, an AI-assisted worm spreads through government servers to Etherscan, DeepSeek trains across Nvidia and Huawei chips, and Bitcoin breaks below 6,000. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-d53ce8fc-60fd-4601-ad02-05eb7fdd3564.mp3" length="15559268" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-d53ce8fc-60fd-4601-ad02-05eb7fdd3564</guid>
+    <pubDate>Tue, 15 Dec 2026 13:26:24 +0000</pubDate>
+    <itunes:duration>971</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
