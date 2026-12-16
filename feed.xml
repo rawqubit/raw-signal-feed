@@ -822,5 +822,15 @@ AI Generated</description>
     <pubDate>Tue, 15 Dec 2026 13:26:24 +0000</pubDate>
     <itunes:duration>971</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 16, 2026</title>
+    <description>Nvidia halts legal chip shipments to China, Anthropic counts forty-three thousand agents inside its own walls, decision models price the yes-or-no layer of every agent, WisdomTree gets a path to tokenized ETF shares while Bitcoin sulks near forty-four thousand, and OpenAI pitches Washington a referee with a pause button. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-34eae6f7-bdb9-46f7-ac55-36a6e0377746.mp3" length="15584228" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-34eae6f7-bdb9-46f7-ac55-36a6e0377746</guid>
+    <pubDate>Wed, 16 Dec 2026 13:25:43 +0000</pubDate>
+    <itunes:duration>972</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
