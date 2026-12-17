@@ -832,5 +832,15 @@ AI Generated</description>
     <pubDate>Wed, 16 Dec 2026 13:25:43 +0000</pubDate>
     <itunes:duration>972</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 17, 2026</title>
+    <description>Google gates a cyber model that reportedly found over a hundred zero-days, four states ask a court to pause high-risk frontier models, Databricks raises at a two hundred thirty-six billion dollar valuation, the SEC draws a control line for DeFi lending as Bitcoin bounces, and Micron reports tonight. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-05f0a729-b883-45a2-bfaf-3abbb078232f.mp3" length="15239780" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-05f0a729-b883-45a2-bfaf-3abbb078232f</guid>
+    <pubDate>Thu, 17 Dec 2026 13:33:37 +0000</pubDate>
+    <itunes:duration>951</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
