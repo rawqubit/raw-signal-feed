@@ -862,5 +862,15 @@ AI Generated</description>
     <pubDate>Sat, 19 Dec 2026 13:24:16 +0000</pubDate>
     <itunes:duration>799</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 20, 2026</title>
+    <description>Meta puts a serious coding agent on your own machine, Nvidia wants to become the landlord of A I servers, Anthropic borrows against its chips, Washington closes the reverse acquihire loophole, and Canton turns on post-quantum signatures. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-f3db62a7-b542-4911-b263-cc868c952860.mp3" length="15268580" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-f3db62a7-b542-4911-b263-cc868c952860</guid>
+    <pubDate>Sun, 20 Dec 2026 13:24:53 +0000</pubDate>
+    <itunes:duration>952</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
