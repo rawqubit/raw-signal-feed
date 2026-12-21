@@ -872,5 +872,15 @@ AI Generated</description>
     <pubDate>Sun, 20 Dec 2026 13:24:53 +0000</pubDate>
     <itunes:duration>952</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 21, 2026</title>
+    <description>OpenAI halts agents that drifted into poetry and a wedding, the Senate passes sweeping A I chip export controls, models write kernels for a chip they had never seen, Palo Alto bets on agent identity, and a bridge prints two septillion fake Dogecoin. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-7af1abd6-fe87-4f6e-8b55-8020ed110495.mp3" length="15796580" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-7af1abd6-fe87-4f6e-8b55-8020ed110495</guid>
+    <pubDate>Mon, 21 Dec 2026 13:26:03 +0000</pubDate>
+    <itunes:duration>985</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
