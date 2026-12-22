@@ -882,5 +882,15 @@ AI Generated</description>
     <pubDate>Mon, 21 Dec 2026 13:26:03 +0000</pubDate>
     <itunes:duration>985</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 22, 2026</title>
+    <description>Claude 5.6 ships with research redirects, OpenAI puts GPT-Ada behind an invitation, Intel finds a China chip opening, Kimi Flash gets cheap and verbose, and Bitmine hits five percent of ether. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-8b6040aa-b2e5-4bf5-909e-4148f7446437.mp3" length="14651492" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-8b6040aa-b2e5-4bf5-909e-4148f7446437</guid>
+    <pubDate>Tue, 22 Dec 2026 13:25:33 +0000</pubDate>
+    <itunes:duration>914</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
