@@ -902,5 +902,15 @@ AI Generated</description>
     <pubDate>Wed, 23 Dec 2026 13:24:35 +0000</pubDate>
     <itunes:duration>1047</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 24, 2026</title>
+    <description>Washington extends the China trade truce while the chip bill waits, Sam Altman asks for a federal agency that could cap frontier AI, Z.ai open-sources a looped 754B model, an AI-assisted attack takes Ivanti's cloud offline, and crypto bounces into hot inflation. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-b8c2591c-4942-4315-bd5a-a16ecffb747e.mp3" length="16694372" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-b8c2591c-4942-4315-bd5a-a16ecffb747e</guid>
+    <pubDate>Thu, 24 Dec 2026 13:25:05 +0000</pubDate>
+    <itunes:duration>1042</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
