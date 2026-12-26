@@ -24,7 +24,7 @@ ET.register_namespace("atom", ATOM)
 TITLE = "Raw Signal"
 DESCRIPTION = (
     "Raw Signal is your daily briefing on tech, AI, and crypto - the signal, "
-    "not the noise. Every morning, Maya and Devon break down the stories that "
+    "not the noise. Every morning, Maya and Nikhil break down the stories that "
     "actually matter: the mechanisms, the money, and the second-order effects "
     "the headlines skip. No hype, no filler. New episodes daily."
 )
