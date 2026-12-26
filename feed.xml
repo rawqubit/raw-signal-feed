@@ -2,7 +2,7 @@
 <rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
 <channel>
   <title>Raw Signal</title>
-  <description>Raw Signal is your daily briefing on tech, AI, and crypto - the signal, not the noise. Every morning, Maya and Devon break down the stories that actually matter: the mechanisms, the money, and the second-order effects the headlines skip. No hype, no filler. New episodes daily.</description>
+  <description>Raw Signal is your daily briefing on tech, AI, and crypto - the signal, not the noise. Every morning, Maya and Nikhil break down the stories that actually matter: the mechanisms, the money, and the second-order effects the headlines skip. No hype, no filler. New episodes daily.</description>
   <language>en</language>
   <itunes:explicit>false</itunes:explicit>
   <atom:link href="https://rawqubit.github.io/raw-signal-feed/feed.xml" rel="self" type="application/rss+xml" />
