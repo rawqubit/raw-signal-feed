@@ -962,5 +962,15 @@ AI Generated</description>
     <pubDate>Tue, 29 Dec 2026 13:24:47 +0000</pubDate>
     <itunes:duration>788</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 30, 2026</title>
+    <description>Google confirms Gemini code was copied over Christmas, Oracle reportedly borrows from Broadcom to buy OpenAI's Jalapeño chips and lease them back, Ant Group's Robbyant raises six billion yuan for robot brains, four states press to pause high-risk AI training, and a judge freezes single-stock perpetuals. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-dbb5a942-fead-4f98-8ee2-a560f65f292b.mp3" length="15336932" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-dbb5a942-fead-4f98-8ee2-a560f65f292b</guid>
+    <pubDate>Wed, 30 Dec 2026 13:25:11 +0000</pubDate>
+    <itunes:duration>957</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
