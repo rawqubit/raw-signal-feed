@@ -972,5 +972,15 @@ AI Generated</description>
     <pubDate>Wed, 30 Dec 2026 13:25:11 +0000</pubDate>
     <itunes:duration>957</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — December 31, 2026</title>
+    <description>Google's TPU volume may match Nvidia's in 2027 with Meta renting capacity, Alibaba's full-duplex voice models train partly on its own chips, a Texas data center brings its own power plant, Bittensor is drained through an unpatched proof flaw, and New York aligns stablecoin rules with federal law. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-39fd9854-c68f-46f3-af3c-c44e35c32c9d.mp3" length="14283620" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-39fd9854-c68f-46f3-af3c-c44e35c32c9d</guid>
+    <pubDate>Thu, 31 Dec 2026 13:26:28 +0000</pubDate>
+    <itunes:duration>891</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
