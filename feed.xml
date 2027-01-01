@@ -982,5 +982,15 @@ AI Generated</description>
     <pubDate>Thu, 31 Dec 2026 13:26:28 +0000</pubDate>
     <itunes:duration>891</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — January 1, 2027</title>
+    <description>Grok 5 lands in closed beta at frontier-cheap prices, River-1-Base open-weights a 2.66-trillion-parameter model few can run, South Korea prints record chip exports while Nvidia reportedly funds substrate plants for 2029, the 35% US fab tax credit lapses, and a BN254 warning urges privacy-pool users to exit. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-e0d729ed-0f42-4326-9198-2d6a1f6a9642.mp3" length="16320740" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-e0d729ed-0f42-4326-9198-2d6a1f6a9642</guid>
+    <pubDate>Fri, 01 Jan 2027 13:25:47 +0000</pubDate>
+    <itunes:duration>1018</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
