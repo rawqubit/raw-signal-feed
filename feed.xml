@@ -992,5 +992,15 @@ AI Generated</description>
     <pubDate>Fri, 01 Jan 2027 13:25:47 +0000</pubDate>
     <itunes:duration>1018</itunes:duration>
   </item>
+  <item>
+    <title>Raw Signal — January 2, 2027</title>
+    <description>IDC forecasts a 2.9 trillion dollar chip market as custom silicon passes GPUs in units, New York and Illinois switch on frontier AI laws, ByteDance makes world models programmable, the FAA takes an option on its air-traffic AI contractor, and hosted wallets plus a retiring oracle relearn crypto's dependency lesson. The signal, not the noise — every morning. Follow RawQubit on X for the thinking between episodes: x.com/RawQubit
+
+AI Generated</description>
+    <enclosure url="https://rawqubit.github.io/raw-signal-feed/audio/ep-a6c9f995-edf7-4c51-9191-b33095a4c925.mp3" length="15224948" type="audio/mpeg" />
+    <guid isPermaLink="false">ep-a6c9f995-edf7-4c51-9191-b33095a4c925</guid>
+    <pubDate>Sat, 02 Jan 2027 13:24:10 +0000</pubDate>
+    <itunes:duration>1086</itunes:duration>
+  </item>
 <itunes:author>Srinikhil Chakilam</itunes:author><itunes:owner><itunes:name>Srinikhil Chakilam</itunes:name><itunes:email>Nikhil@rawqubit.com</itunes:email></itunes:owner><itunes:category text="Technology" /></channel>
 </rss>
